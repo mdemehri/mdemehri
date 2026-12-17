@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Mehrnaz Demehri 👋
 
-<!--
-**mdemehri/mdemehri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software & DevOps Engineer | C#/.NET • Python • CI/CD • Linux • Cloud & Security
+I hold an M.S. in Computer Engineering from UC Irvine and bring 5+ years of enterprise software engineering experience building automation tools, maintaining high-availability systems (99.99% uptime), and applying security hardening in critical infrastructure environments.
 
-Here are some ideas to get you started:
+🔧 Core Technologies & Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Languages & Scripting: C#, .NET Framework, Python, C++, JavaScript, Node.js, PowerShell, SQL
+• DevOps & Automation: Git, GitHub Actions, CI/CD Pipelines, Docker, Linux (Ubuntu), Infrastructure Automation
+• Systems & Security: Vulnerability Mitigation, Security Hardening, Enterprise Systems Troubleshooting, Embedded & Hardware Validation
+
+📂 Featured Repositories
+
+• devops-ci-cd-demo – Automated Python execution and CI/CD workflow using GitHub Actions on Ubuntu runners.
+• voltage-checker – Python utility for automated voltage threshold validation and hardware/parameter verification.
+📫 Connect with me: LinkedIn (linkedin.com) • mdemehri123@gmail.com
