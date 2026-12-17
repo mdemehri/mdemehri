@@ -13,4 +13,4 @@ I hold an M.S. in Computer Engineering from UC Irvine and bring 5+ years of ente
 
 • devops-ci-cd-demo – Automated Python execution and CI/CD workflow using GitHub Actions on Ubuntu runners.
 • voltage-checker – Python utility for automated voltage threshold validation and hardware/parameter verification.
-📫 Connect with me: LinkedIn (linkedin.com) • mdemehri123@gmail.com
+📫 Connect with me: LinkedIn: www.linkedin.com/in/mehrnaz-demehri-5b645349 • mdemehri123@gmail.com
